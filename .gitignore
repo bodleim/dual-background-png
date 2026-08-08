@@ -1,0 +1,7 @@
+node_modules
+.next
+out
+next-env.d.ts
+
+# 원본 참고 자료 (타인의 게시물 캡처, 코드 동작에 불필요)
+fakephoto.pdf
